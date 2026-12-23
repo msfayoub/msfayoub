@@ -14,7 +14,7 @@ Looking for a **software development or AI/ML internship, June to August 2027**.
 | [**Reverse-Proxy**](https://github.com/msfayoub/Reverse-Proxy) | Concurrent load balancer with health checks, failover and an admin API. | Go |
 | [**MAY_Compiler**](https://github.com/msfayoub/MAY_Compiler) | Compiler from a small typed language to RISC-V assembly. Team course project. | C, Flex, Bison |
 
-I built lsmkv and movie-recommender with AI assistance.
+I built lsmkv and movie-recommender with AI assistance, and used it to rework and test Reverse-Proxy.
 
 ## Experience
 
