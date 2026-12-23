@@ -3,13 +3,27 @@
   <img src="assets/header-light.svg" alt="Ayoub Moussaif, computer science engineering student at UM6P, Morocco. Internship wanted: June to August 2027." width="100%">
 </picture>
 
-I like building the parts that usually stay hidden: storage engines, compilers, proxies and ranking models. I'm looking for a **software development or AI/ML internship**.
+I like building the parts that usually stay hidden: storage engines, compilers, 3D inspection and ranking models. I'm looking for a **software development or AI/ML internship**.
 
 **[Portfolio](https://msfayoub.github.io/AyoubMOUSSAIF/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ayoub-moussaif-1287a9354/)** &nbsp;·&nbsp; **[Email](mailto:Ayoub.MOUSSAIF@um6p.ma)**
 
 ## Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### [scan-to-cad](https://github.com/msfayoub/scan-to-cad)
+Compares a 3D scan of a part with its CAD model and tells real defects from scanner noise. **[Try it in your browser](https://msfayoub.github.io/scan-to-cad/):** dent the part and see if it is found.
+
+<a href="https://msfayoub.github.io/scan-to-cad/"><img src="https://raw.githubusercontent.com/msfayoub/scan-to-cad/main/docs/demo.gif" alt="The inspector finds a 0.128 mm dent and misses a 0.029 mm dent" width="100%"></a>
+
+**0.08 mm:** depth at which it finds 90% of 12 mm wide dents, from 1,800 simulated tests
+
+`C++17` `3D geometry` `statistics` `WebAssembly`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -56,7 +70,7 @@ Compiles a small typed language to RISC-V assembly. Team course project; I contr
 </tr>
 </table>
 
-<sub>I built lsmkv and movie-recommender with AI assistance, and used it to rework and test Reverse-Proxy.</sub>
+<sub>I built scan-to-cad, lsmkv and movie-recommender with AI assistance, and used it to rework and test Reverse-Proxy.</sub>
 
 ## Experience
 
