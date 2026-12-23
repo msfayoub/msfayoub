@@ -1,88 +1,37 @@
-# 👨‍💻 Ayoub MOUSSAIF
-**Computer Engineering Student | AI Developer | Full-Stack & DevOps Enthusiast**
+# Ayoub Moussaif
 
-📍 Marrakech, Morocco | 📧 Ayoub.MOUSSAIF@um6p.ma 
+Fourth-year computer science engineering student at **UM6P, College of Computing** (Morocco).
+Looking for a **software development or AI/ML internship, June to August 2027**.
 
----
+[Portfolio](https://msfayoub.github.io/AyoubMOUSSAIF/) · [LinkedIn](https://www.linkedin.com/in/ayoub-moussaif-1287a9354/) · [Ayoub.MOUSSAIF@um6p.ma](mailto:Ayoub.MOUSSAIF@um6p.ma)
 
-## 👋 About Me
+## Projects
 
-I'm a passionate Computer Engineering student at UM6P College of Computing, specializing in artificial intelligence, web development, and DevOps. I thrive in interdisciplinary teams and enjoy solving complex problems through innovative technical solutions. With a strong foundation in both theoretical computer science and practical software engineering, I'm constantly expanding my skillset to build impactful projects.
+| Project | What it is | Built with |
+|---|---|---|
+| [**lsmkv**](https://github.com/msfayoub/lsmkv) | Two crash-safe storage engines: an LSM tree and a B+ tree with ARIES recovery. Tested with 80,000+ simulated power losses. | C++17 |
+| [**movie-recommender**](https://github.com/msfayoub/movie-recommender) | Recommendation engine for MovieLens 20M that explains its suggestions, with a web app. | Python, NumPy, FastAPI |
+| [**Reverse-Proxy**](https://github.com/msfayoub/Reverse-Proxy) | Concurrent load balancer with health checks, failover and an admin API. | Go |
+| [**MAY_Compiler**](https://github.com/msfayoub/MAY_Compiler) | Compiler from a small typed language to RISC-V assembly. Team course project. | C, Flex, Bison |
 
----
+I built lsmkv and movie-recommender with AI assistance.
 
-## 🎓 Education
+## Experience
 
-**Diploma in Computer Engineering**  
-`2023 - Present`  
-*UM6P - College of Computing, Benguerir*
+- **Software Development Intern, Groupe Managem** (June to July 2026): offline Kotlin Android app that replaced Excel-based warehouse equipment tracking
+- **3D Model Processing Intern, Stellantis** (February to June 2026): Python mesh processing for a scan-to-CAD inspection pipeline
 
-**Relevant Coursework:** Algorithms & Data Structures, Software Engineering, Database Systems, Computer Networks, Artificial Intelligence, Operating Systems, Distributed Systems
+## Competitions
 
----
+- CYBER.AI (UM6P) 2026: 2nd overall, best attack model
+- Game of Codes 2026: bronze medal
+- Moroccan Collegiate Programming Contest 2025: 12th nationally, as a team
 
-## 🔧 Technical Skills
+## Skills
 
-### **Programming Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Languages:** C, C++, Java, Kotlin, Python, Go, JavaScript, SQL  
+**Web and mobile:** Django, Vue.js, Nuxt.js, Firebase, Android  
+**DevOps:** Git, Linux, Docker, Jenkins, GitHub Actions, SonarQube  
+**AI/ML:** computer vision, YOLO, 3D point clouds, RAG
 
-### **AI & Computer Vision**
-![YOLO](https://img.shields.io/badge/YOLO-000000?style=for-the-badge&logo=yolo&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-4285F4?style=for-the-badge&logo=google-lens&logoColor=white)
-
-### **Web Development**
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### **DevOps & CI/CD**
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-
-### **Databases & Tools**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 💼 Professional Experience
-
-### **Local Domotics Competition - Hackathon** `2025`
-*UM6P, Benguerir*
-
-- Developed an **AI-powered plant health monitoring system** using **YOLO-based computer vision**
-- Created an image processing pipeline to detect plant conditions and analyze crop vitality
-- Integrated the AI module into a smart home system for optimized urban agriculture
-- **Technologies:** Python, YOLO, OpenCV, IoT integration
-
-### **Moroccan Collegiate Programming Contest (MCPC)** `2025`
-*UM6P Rabat*
-
-- Placed **12th nationally** in competitive programming competition
-- Solved **5 complex algorithmic problems** under time pressure with a team
-- Applied advanced data structures and optimized algorithms for efficient solutions
-- **Skills Enhanced:** Competitive programming, problem-solving under pressure, teamwork
-
----
-
-## 🚀 Featured Projects
-
-### **🌱 AI-Powered Smart Agriculture System**
-*Python, YOLO, Computer Vision, IoT*
-> Developed during the Local Domotics Competition, this system uses computer vision to monitor plant health and optimize urban farming. The YOLO-based model detects plant conditions from images and integrates with smart home systems for automated care.
-
-```python
-# Example of the AI module concept
-def analyze_plant_health(image):
-    # YOLO model for plant condition detection
-    # Returns vitality score and recommendations
-    pass
+Languages I speak: Arabic (native), English (C1), French (B2)
