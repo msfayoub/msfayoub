@@ -1,37 +1,82 @@
-# Ayoub Moussaif
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Ayoub Moussaif, computer science engineering student at UM6P, Morocco. Internship wanted: June to August 2027." width="100%">
+</picture>
 
-Fourth-year computer science engineering student at **UM6P, College of Computing** (Morocco).
-Looking for a **software development or AI/ML internship, June to August 2027**.
+I like building the parts that usually stay hidden: storage engines, compilers, proxies and ranking models. I'm looking for a **software development or AI/ML internship**.
 
-[Portfolio](https://msfayoub.github.io/AyoubMOUSSAIF/) · [LinkedIn](https://www.linkedin.com/in/ayoub-moussaif-1287a9354/) · [Ayoub.MOUSSAIF@um6p.ma](mailto:Ayoub.MOUSSAIF@um6p.ma)
+**[Portfolio](https://msfayoub.github.io/AyoubMOUSSAIF/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ayoub-moussaif-1287a9354/)** &nbsp;·&nbsp; **[Email](mailto:Ayoub.MOUSSAIF@um6p.ma)**
 
 ## Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**lsmkv**](https://github.com/msfayoub/lsmkv) | Two crash-safe storage engines: an LSM tree and a B+ tree with ARIES recovery. Tested with 80,000+ simulated power losses. | C++17 |
-| [**movie-recommender**](https://github.com/msfayoub/movie-recommender) | Recommendation engine trained on 20 million ratings. Explains its suggestions and ranks 2.3x better (NDCG@10) than popularity. | Python, NumPy, FastAPI |
-| [**Reverse-Proxy**](https://github.com/msfayoub/Reverse-Proxy) | Concurrent load balancer with health checks, failover and an admin API. | Go |
-| [**MAY_Compiler**](https://github.com/msfayoub/MAY_Compiler) | Compiler from a small typed language to RISC-V assembly. Team course project. | C, Flex, Bison |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I built lsmkv and movie-recommender with AI assistance, and used it to rework and test Reverse-Proxy.
+### [lsmkv](https://github.com/msfayoub/lsmkv)
+Two crash-safe storage engines behind one interface: an LSM tree and a B+ tree with ARIES recovery.
+
+**80,000+** simulated power losses, no synced write lost
+
+`C++17` `databases` `concurrency`
+
+</td>
+<td width="50%" valign="top">
+
+### [movie-recommender](https://github.com/msfayoub/movie-recommender)
+Suggests movies and says which of your favorites each suggestion is based on. Trained on 20 million ratings.
+
+**2.3x** the ranking quality (NDCG@10) of a popularity list
+
+`Python` `machine learning` `FastAPI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Reverse-Proxy](https://github.com/msfayoub/Reverse-Proxy)
+Load balancer with health checks and an admin API. Uses only the Go standard library.
+
+**Automatic failover:** refused requests go to another server
+
+`Go` `networking` `concurrency`
+
+</td>
+<td width="50%" valign="top">
+
+### [MAY_Compiler](https://github.com/msfayoub/MAY_Compiler)
+Compiles a small typed language to RISC-V assembly. Team course project; I contributed nested functions.
+
+**Tested end to end:** compiled samples run in a RISC-V simulator
+
+`C` `Flex` `Bison`
+
+</td>
+</tr>
+</table>
+
+<sub>I built lsmkv and movie-recommender with AI assistance, and used it to rework and test Reverse-Proxy.</sub>
 
 ## Experience
 
-- **Software Development Intern, Groupe Managem** (June to July 2026): offline Kotlin Android app that replaced Excel-based warehouse equipment tracking
-- **3D Model Processing Intern, Stellantis** (February to June 2026): Python mesh processing for a scan-to-CAD inspection pipeline
+**Software Development Intern, Groupe Managem** · June to July 2026<br>
+Built an offline Kotlin Android app that replaced Excel-based tracking of warehouse equipment.
+
+**3D Model Processing Intern, Stellantis** · February to June 2026<br>
+Processed 3D meshes in Python to compare scanned parts with their CAD models.
 
 ## Competitions
 
-- CYBER.AI (UM6P) 2026: 2nd overall, best attack model
-- Game of Codes 2026: bronze medal
-- Moroccan Collegiate Programming Contest 2025: 12th nationally, as a team
+| Result | Competition | Year |
+|---|---|---|
+| **2nd overall**, best attack model | CYBER.AI, UM6P | 2026 |
+| **Bronze medal** | Game of Codes | 2026 |
+| **12th nationally**, team | Moroccan Collegiate Programming Contest | 2025 |
 
-## Skills
+## Also in my toolbox
 
-**Languages:** C, C++, Java, Kotlin, Python, Go, JavaScript, SQL  
-**Web and mobile:** Django, Vue.js, Nuxt.js, Firebase, Android  
-**DevOps:** Git, Linux, Docker, Jenkins, GitHub Actions, SonarQube  
-**AI/ML:** computer vision, YOLO, 3D point clouds, RAG
-
-Languages I speak: Arabic (native), English (C1), French (B2)
+**Web and mobile:** Django, Vue.js, Nuxt.js, Firebase, Android<br>
+**DevOps:** Linux, Docker, Jenkins, GitHub Actions, SonarQube<br>
+**AI/ML:** computer vision, YOLO, 3D point clouds, recommender systems, RAG<br>
+**Spoken languages:** Arabic (native), English (C1), French (B2)

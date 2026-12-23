@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="Ayoub Moussaif, computer science engineering student">
+<rect x="1" y="1" width="1198" height="328" rx="14" fill="#fbfaf7" stroke="#d8d3c8" stroke-width="2"/>
+<text x="52" y="122" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#1d2430" text-anchor="start">Ayoub Moussaif</text>
+<text x="54" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="400" fill="#5a6270" text-anchor="start">Computer science engineering</text>
+<text x="54" y="201" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="400" fill="#5a6270" text-anchor="start">student at UM6P, Morocco</text>
+<rect x="54" y="238" width="428" height="46" rx="8" fill="#0b6b5d"/>
+<text x="268" y="268" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fbfaf7" text-anchor="middle">Internship wanted: June to August 2027</text>
+<path d="M777.0 122C777.0 170 648.0 156 648.0 205" fill="none" stroke="#0b6b5d" stroke-width="2"/>
+<path d="M861.0 122C861.0 170 867.0 156 867.0 205" fill="none" stroke="#0b6b5d" stroke-width="2"/>
+<path d="M959.0 122C959.0 170 1087.0 156 1087.0 205" fill="none" stroke="#0b6b5d" stroke-width="2"/>
+<rect x="777.0" y="76" width="182" height="46" rx="7" fill="#ffffff" stroke="#0b6b5d" stroke-width="2"/>
+<text x="819.0" y="105" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="600" fill="#1d2430" text-anchor="middle">Java</text>
+<path d="M861.0 76v46" stroke="#0b6b5d" stroke-width="2"/>
+<text x="910.0" y="105" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="600" fill="#1d2430" text-anchor="middle">Python</text>
+<rect x="584" y="208" width="128" height="46" rx="7" fill="#ffffff" stroke="#d8d3c8" stroke-width="2"/>
+<text x="603.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">C</text>
+<path d="M622 208v46" stroke="#d8d3c8" stroke-width="2"/>
+<text x="646.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">C++</text>
+<path d="M670 208v46" stroke="#d8d3c8" stroke-width="2"/>
+<text x="691.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">Go</text>
+<rect x="742" y="208" width="250" height="46" rx="7" fill="#ffffff" stroke="#d8d3c8" stroke-width="2"/>
+<text x="771.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">Java</text>
+<path d="M800 208v46" stroke="#d8d3c8" stroke-width="2"/>
+<text x="858.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">JavaScript</text>
+<path d="M916 208v46" stroke="#d8d3c8" stroke-width="2"/>
+<text x="954.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">Kotlin</text>
+<rect x="1022" y="208" width="130" height="46" rx="7" fill="#ffffff" stroke="#d8d3c8" stroke-width="2"/>
+<text x="1061.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">Python</text>
+<path d="M1100 208v46" stroke="#d8d3c8" stroke-width="2"/>
+<text x="1126.0" y="237" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="17" font-weight="400" fill="#1d2430" text-anchor="middle">SQL</text>
+<path d="M715 231.0H737m-7 -5l7 5l-7 5" fill="none" stroke="#5a6270" stroke-width="2"/>
+<path d="M995 231.0H1017m-7 -5l7 5l-7 5" fill="none" stroke="#5a6270" stroke-width="2"/>
+<text x="868.0" y="290" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6270" text-anchor="middle">languages I use, indexed in a B+ tree</text>
+</svg>
