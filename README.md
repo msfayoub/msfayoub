@@ -10,7 +10,7 @@ Looking for a **software development or AI/ML internship, June to August 2027**.
 | Project | What it is | Built with |
 |---|---|---|
 | [**lsmkv**](https://github.com/msfayoub/lsmkv) | Two crash-safe storage engines: an LSM tree and a B+ tree with ARIES recovery. Tested with 80,000+ simulated power losses. | C++17 |
-| [**movie-recommender**](https://github.com/msfayoub/movie-recommender) | Recommendation engine for MovieLens 20M that explains its suggestions, with a web app. | Python, NumPy, FastAPI |
+| [**movie-recommender**](https://github.com/msfayoub/movie-recommender) | Recommendation engine trained on 20 million ratings. Explains its suggestions and ranks 2.3x better (NDCG@10) than popularity. | Python, NumPy, FastAPI |
 | [**Reverse-Proxy**](https://github.com/msfayoub/Reverse-Proxy) | Concurrent load balancer with health checks, failover and an admin API. | Go |
 | [**MAY_Compiler**](https://github.com/msfayoub/MAY_Compiler) | Compiler from a small typed language to RISC-V assembly. Team course project. | C, Flex, Bison |
 
